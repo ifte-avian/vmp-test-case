@@ -1154,8 +1154,2975 @@
                 </div>
             </div>
 
-            <!-- Continue with remaining categories... -->
-            <!-- Due to length constraints, I'll create separate pages for remaining categories -->
+            <!-- 3. Account Management -->
+            <div class="test-category" id="account">
+                <div class="category-header">
+                    <h2><span class="category-icon">👤</span> Account Management <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+                    
+                    <div class="test-case priority-p0">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACC-001</span>
+                            <span class="test-priority">P0 - Critical</span>
+                        </div>
+                        <h3 class="test-title">Account Login</h3>
+                        <p class="test-objective">Test user account authentication</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Valid account credentials available</li>
+                                <li>Internet connectivity present</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Account screen</li>
+                                <li>Enter valid username/email and password</li>
+                                <li>Tap login button</li>
+                                <li>Verify authentication success</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Successful authentication</li>
+                                <li>✅ Account details displayed</li>
+                                <li>✅ Premium status updated if applicable</li>
+                                <li>✅ User data synced from server</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 account_login_successful</span>
+                            <span class="tag">Authentication</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACC-002</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Create New Account</h3>
+                        <p class="test-objective">Test new account creation process</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Valid email for registration</li>
+                                <li>Not currently logged in</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Account screen</li>
+                                <li>Tap "Create Account" button</li>
+                                <li>Enter required information (email, password)</li>
+                                <li>Complete registration process</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Account created successfully</li>
+                                <li>✅ Verification email sent (if required)</li>
+                                <li>✅ Auto-login after creation</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 create_account_button_tapped</span>
+                            <span class="tag">Registration</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACC-003</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Account Logout</h3>
+                        <p class="test-objective">Test account logout functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Currently logged into account</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Account settings</li>
+                                <li>Tap logout/sign out button</li>
+                                <li>Confirm logout action if prompted</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Account logged out successfully</li>
+                                <li>✅ App returns to free/limited mode</li>
+                                <li>✅ Local account data cleared</li>
+                                <li>✅ Premium features no longer accessible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 account_logout_tapped</span>
+                            <span class="tag">Authentication</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACC-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Account Recovery</h3>
+                        <p class="test-objective">Test account recovery/password reset process</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Existing account with known email</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to login screen</li>
+                                <li>Tap "Forgot Password/Recover Account"</li>
+                                <li>Enter account email</li>
+                                <li>Follow recovery process</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Recovery email sent</li>
+                                <li>✅ Password reset process works</li>
+                                <li>✅ Can login with new password</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 account_recovery_initiated</span>
+                            <span class="tag">Recovery</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACC-005</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Delete Account</h3>
+                        <p class="test-objective">Test account deletion functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Authenticated account</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Account settings</li>
+                                <li>Find Delete Account option</li>
+                                <li>Confirm deletion with required authentication</li>
+                                <li>Verify account removal</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Account deletion confirmation dialog shown</li>
+                                <li>✅ Account completely removed from system</li>
+                                <li>✅ Cannot login with deleted credentials</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 delete_account_confirm_button_tapped</span>
+                            <span class="tag">Account Deletion</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACC-006</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Account Status Display</h3>
+                        <p class="test-objective">Test account status and subscription display</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Authenticated account</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Login to account</li>
+                                <li>Check account status section</li>
+                                <li>Verify subscription details</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Account type displayed (Free/Premium)</li>
+                                <li>✅ Subscription expiry shown if applicable</li>
+                                <li>✅ Premium features accessibility indicated</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Account Info</span>
+                            <span class="tag ui">Display</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 4. Premium & Subscription -->
+            <div class="test-category" id="premium">
+                <div class="category-header">
+                    <h2><span class="category-icon">💎</span> Premium & Subscription <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p0">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRM-001</span>
+                            <span class="test-priority">P0 - Critical</span>
+                        </div>
+                        <h3 class="test-title">Premium Paywall Display</h3>
+                        <p class="test-objective">Test RevenueCat paywall presentation</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Non-premium account</li>
+                                <li>RevenueCat configured</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Access premium-only feature</li>
+                                <li>Verify paywall displays</li>
+                                <li>Check pricing options shown</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ RevenueCat paywall loads within 5 seconds</li>
+                                <li>✅ Current pricing displayed correctly</li>
+                                <li>✅ Multiple subscription options shown</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 premium_paywall_viewed</span>
+                            <span class="tag">RevenueCat</span>
+                            <span class="tag">IAP</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p0">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRM-002</span>
+                            <span class="test-priority">P0 - Critical</span>
+                        </div>
+                        <h3 class="test-title">Subscription Purchase</h3>
+                        <p class="test-objective">Test premium subscription purchase flow</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Valid payment method in App Store</li>
+                                <li>Test account or sandbox environment</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to premium subscription screen</li>
+                                <li>Select subscription plan</li>
+                                <li>Complete App Store purchase flow</li>
+                                <li>Verify premium activation</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ App Store purchase completes successfully</li>
+                                <li>✅ Premium status activated immediately</li>
+                                <li>✅ All premium features unlocked</li>
+                                <li>✅ Receipt validated by RevenueCat</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 subscription_purchased</span>
+                            <span class="tag">Purchase</span>
+                            <span class="tag">RevenueCat</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRM-003</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Subscription Restoration</h3>
+                        <p class="test-objective">Test subscription restoration functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Previous purchase on same Apple ID</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Delete and reinstall app</li>
+                                <li>Login to account</li>
+                                <li>Tap "Restore Purchases" button</li>
+                                <li>Verify premium status restored</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Purchases restored from App Store</li>
+                                <li>✅ Premium status reactivated</li>
+                                <li>✅ All premium features accessible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 restore_purchase_button_tapped</span>
+                            <span class="tag">Restoration</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRM-004</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Premium Feature Access</h3>
+                        <p class="test-objective">Test premium feature accessibility for subscribers</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Active premium subscription</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Verify premium badge/indicator in account</li>
+                                <li>Access premium-only servers</li>
+                                <li>Test all premium-only features</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Premium badge visible in account</li>
+                                <li>✅ All premium servers accessible</li>
+                                <li>✅ No paywall prompts for premium features</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Premium Access</span>
+                            <span class="tag">Features</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRM-005</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Subscription Cancellation</h3>
+                        <p class="test-objective">Test subscription cancellation handling</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Active subscription</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Cancel subscription via App Store settings</li>
+                                <li>Continue using app until expiry date</li>
+                                <li>Verify downgrade behavior at expiry</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ App continues premium until expiry date</li>
+                                <li>✅ Graceful downgrade to free features</li>
+                                <li>✅ Paywall prompts return after expiry</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Cancellation</span>
+                            <span class="tag">Downgrade</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRM-006</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Family Sharing Premium</h3>
+                        <p class="test-objective">Test premium status via family sharing</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Family sharing setup with premium owner</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Join family with premium owner</li>
+                                <li>Verify premium status activated</li>
+                                <li>Test premium feature access</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Premium status granted via family</li>
+                                <li>✅ Premium features accessible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 family_premium_activated</span>
+                            <span class="tag">Family Sharing</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 5. Settings & Configuration -->
+            <div class="test-category" id="settings">
+                <div class="category-header">
+                    <h2><span class="category-icon">⚙️</span> Settings & Configuration <span class="test-count">(5)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-SET-001</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Always-On VPN Setting</h3>
+                        <p class="test-objective">Test Always-On VPN configuration</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Settings screen accessible</li>
+                                <li>At least one VPN protocol configured</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Settings screen</li>
+                                <li>Toggle Always-On VPN setting</li>
+                                <li>Verify system VPN configuration</li>
+                                <li>Test auto-connection after app kill</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Setting persists between app launches</li>
+                                <li>✅ iOS VPN profile updated with on-demand rules</li>
+                                <li>✅ VPN auto-connects after device reboot</li>
+                                <li>✅ Only last connected protocol gets on-demand enabled</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 always_on_vpn_toggled</span>
+                            <span class="tag vpn">Always-On</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-SET-002</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Appearance/Theme Setting</h3>
+                        <p class="test-objective">Test app appearance customization</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Theme options available in settings</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to appearance settings</li>
+                                <li>Switch between light/dark/auto modes</li>
+                                <li>Verify UI updates immediately</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Theme changes applied instantly</li>
+                                <li>✅ Setting persists between launches</li>
+                                <li>✅ All screens respect theme choice</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag ui">Theme</span>
+                            <span class="tag">Appearance</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-SET-003</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Language/Localization Setting</h3>
+                        <p class="test-objective">Test language switching functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Multiple languages available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Open language settings</li>
+                                <li>Select different language</li>
+                                <li>Verify UI text updates</li>
+                                <li>Test all major screens</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ All text translates to selected language</li>
+                                <li>✅ Number formatting adapts to locale</li>
+                                <li>✅ Date/time formatting localizes</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 language_changed</span>
+                            <span class="tag">Localization</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-SET-004</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Analytics Opt-out</h3>
+                        <p class="test-objective">Test analytics tracking preferences</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Analytics settings available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Find analytics/privacy settings</li>
+                                <li>Toggle analytics collection</li>
+                                <li>Verify setting respected</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Analytics collection stops when disabled</li>
+                                <li>✅ Setting persists between launches</li>
+                                <li>✅ Privacy respected according to choice</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Privacy</span>
+                            <span class="tag">Analytics</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-SET-005</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Notification Settings</h3>
+                        <p class="test-objective">Test notification preferences configuration</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Notification permissions granted</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to notification settings</li>
+                                <li>Toggle different notification types</li>
+                                <li>Verify setting changes apply</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Notification preferences save correctly</li>
+                                <li>✅ Disabled notifications don't appear</li>
+                                <li>✅ Enabled notifications work as expected</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Notifications</span>
+                            <span class="tag">Settings</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 6. Dark Web Monitor -->
+            <div class="test-category" id="dark-web">
+                <div class="category-header">
+                    <h2><span class="category-icon">🕵️</span> Dark Web Monitor <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-DWM-001</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Add Email for Monitoring</h3>
+                        <p class="test-objective">Test adding email address for breach monitoring</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Dark Web Monitor feature accessible</li>
+                                <li>Valid email address</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Dark Web Monitor screen</li>
+                                <li>Tap "Add Email" button</li>
+                                <li>Enter valid email address</li>
+                                <li>Complete OTP verification if required</li>
+                                <li>Verify email added to monitoring list</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Email validation works correctly</li>
+                                <li>✅ OTP verification process completes</li>
+                                <li>✅ Email appears in monitoring list</li>
+                                <li>✅ Breach scan initiates automatically</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 dark_web_add_email_button_tapped</span>
+                            <span class="tag">Dark Web</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-DWM-002</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Email Breach Detection</h3>
+                        <p class="test-objective">Test breach detection and notification display</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Email being monitored</li>
+                                <li>Breach data available (test email)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Wait for breach scan completion</li>
+                                <li>Check for breach indicators</li>
+                                <li>Tap breach details if found</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Breach data displayed with red indicators</li>
+                                <li>✅ Breach details dialog opens correctly</li>
+                                <li>✅ Breach information (date, source) shown</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 dark_web_view_breach_details_tapped</span>
+                            <span class="tag">Breach Detection</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-DWM-003</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Remove Monitored Email</h3>
+                        <p class="test-objective">Test removing email from monitoring list</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>At least one email currently monitored</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Locate email in monitoring list</li>
+                                <li>Tap delete/remove button</li>
+                                <li>Confirm removal if prompted</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Email removed from list immediately</li>
+                                <li>✅ Confirmation dialog shown before deletion</li>
+                                <li>✅ Monitoring for that email stops</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 dark_web_delete_email_tapped</span>
+                            <span class="tag">Email Management</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-DWM-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Refresh Email Status</h3>
+                        <p class="test-objective">Test manual refresh of breach status</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Monitored emails exist in list</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Tap refresh button on monitored email</li>
+                                <li>Wait for scan completion</li>
+                                <li>Verify updated status displays</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Loading indicator shown during scan</li>
+                                <li>✅ Status updates with latest results</li>
+                                <li>✅ New breaches detected if any</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 dark_web_refresh_tapped</span>
+                            <span class="tag">Refresh</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-DWM-005</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Premium Banner Display</h3>
+                        <p class="test-objective">Test premium upgrade prompts in Dark Web Monitor</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Free account (non-premium)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Access Dark Web Monitor as free user</li>
+                                <li>Look for premium banners/prompts</li>
+                                <li>Tap premium banner if shown</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Premium upgrade banner visible</li>
+                                <li>✅ Premium paywall opens when tapped</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 dark_web_premium_banner_tapped</span>
+                            <span class="tag">Premium</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-DWM-006</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">OTP Verification Process</h3>
+                        <p class="test-objective">Test OTP verification for email addition</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Email address with OTP capability</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Add new email for monitoring</li>
+                                <li>Receive OTP code</li>
+                                <li>Enter OTP code in verification dialog</li>
+                                <li>Complete verification</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ OTP sent to provided email</li>
+                                <li>✅ OTP verification succeeds with correct code</li>
+                                <li>✅ Error shown for incorrect code</li>
+                                <li>✅ Resend OTP option available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">OTP</span>
+                            <span class="tag">Verification</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 7. Family Sharing -->
+            <div class="test-category" id="family">
+                <div class="category-header">
+                    <h2><span class="category-icon">👨‍👩‍👧‍👦</span> Family Sharing <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-FAM-001</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Create Family</h3>
+                        <p class="test-objective">Test family creation process</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Premium account</li>
+                                <li>No existing family membership</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Family Sharing screen</li>
+                                <li>Tap "Create Family" button</li>
+                                <li>Complete family setup process</li>
+                                <li>Verify family created successfully</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Family created with user as owner</li>
+                                <li>✅ Invitation links/QR code generated</li>
+                                <li>✅ Family status displayed correctly</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 family_sharing_create_button_tapped</span>
+                            <span class="tag">Family Management</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-FAM-002</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Join Family via Invitation</h3>
+                        <p class="test-objective">Test joining existing family with invitation</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Valid family invitation link/code</li>
+                                <li>Not currently in a family</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Receive family invitation (link/QR code)</li>
+                                <li>Open invitation in VMP app</li>
+                                <li>Accept invitation</li>
+                                <li>Verify family membership</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Successfully joins family</li>
+                                <li>✅ Premium status activated if owner has premium</li>
+                                <li>✅ Family owner information displayed</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 family_sharing_accept_invitation_button_tapped</span>
+                            <span class="tag">Join Family</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-FAM-003</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Send Family Invitation</h3>
+                        <p class="test-objective">Test sending invitations to family members</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Family owner account</li>
+                                <li>Existing family created</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Open Family Sharing screen as owner</li>
+                                <li>Tap "Send Invitation" or share button</li>
+                                <li>Choose sharing method (email/link/QR)</li>
+                                <li>Send invitation</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Invitation link/QR code generated</li>
+                                <li>✅ Sharing options available (Messages, Email, etc.)</li>
+                                <li>✅ Invitation trackable in family management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 family_sharing_send_invite_button_tapped</span>
+                            <span class="tag">Invitations</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-FAM-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Leave Family</h3>
+                        <p class="test-objective">Test leaving family as member</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Family member (not owner)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Family Sharing screen</li>
+                                <li>Tap "Leave Family" button</li>
+                                <li>Confirm leaving action</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Leaves family successfully</li>
+                                <li>✅ Premium status revoked if shared</li>
+                                <li>✅ Confirmation dialog shown</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 family_sharing_leave_button_tapped</span>
+                            <span class="tag">Leave Family</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-FAM-005</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Remove Family Member</h3>
+                        <p class="test-objective">Test removing member as family owner</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Family owner account</li>
+                                <li>At least one family member</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>View family member list</li>
+                                <li>Select member to remove</li>
+                                <li>Confirm removal action</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Member removed from family</li>
+                                <li>✅ Member's premium status revoked</li>
+                                <li>✅ Member list updates immediately</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 family_sharing_remove_member_button_tapped</span>
+                            <span class="tag">Member Management</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-FAM-006</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">QR Code Invitation</h3>
+                        <p class="test-objective">Test QR code generation and scanning for family invite</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Family owner account</li>
+                                <li>Camera permission granted</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Generate QR code for family invitation</li>
+                                <li>Another user scans QR code</li>
+                                <li>Verify family join process initiates</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ QR code generated correctly</li>
+                                <li>✅ QR code scanning works</li>
+                                <li>✅ Join flow initiates automatically</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">QR Code</span>
+                            <span class="tag">Invitation</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 8. Help & Support -->
+            <div class="test-category" id="help">
+                <div class="category-header">
+                    <h2><span class="category-icon">❓</span> Help & Support <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-HLP-001</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Help Categories Navigation</h3>
+                        <p class="test-objective">Test help category selection and navigation</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Help & Support screen accessible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Help & Support screen</li>
+                                <li>Browse available help categories</li>
+                                <li>Select specific help category</li>
+                                <li>Verify content loads</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Help categories listed clearly</li>
+                                <li>✅ Relevant help content displayed</li>
+                                <li>✅ Navigation smooth between categories</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 help_category_selected</span>
+                            <span class="tag">Help</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-HLP-002</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">VPN Speed Issues Help</h3>
+                        <p class="test-objective">Test VPN speed troubleshooting section</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>VPN Speed Issues help available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to VPN Speed Issues help</li>
+                                <li>Review troubleshooting steps</li>
+                                <li>Test suggested solutions</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Speed troubleshooting steps clear</li>
+                                <li>✅ Technical details appropriate for users</li>
+                                <li>✅ Actionable solutions provided</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Troubleshooting</span>
+                            <span class="tag">Speed</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-HLP-003</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Connection Issues Help</h3>
+                        <p class="test-objective">Test VPN connection troubleshooting</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Connection Issues help available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Open Connection Issues help section</li>
+                                <li>Follow troubleshooting steps</li>
+                                <li>Test recommended solutions</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Connection troubleshooting comprehensive</li>
+                                <li>✅ Steps ordered by likelihood of success</li>
+                                <li>✅ Clear instructions for each step</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Troubleshooting</span>
+                            <span class="tag vpn">Connection</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-HLP-004</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Email Support Contact</h3>
+                        <p class="test-objective">Test email support functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Email support configured</li>
+                                <li>Email client available on device</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Help & Support</li>
+                                <li>Tap "Email Us" or contact button</li>
+                                <li>Verify email client opens with pre-filled info</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Email client opens correctly</li>
+                                <li>✅ Support email address pre-filled</li>
+                                <li>✅ Subject line auto-populated if applicable</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 help_email_us_button_tapped</span>
+                            <span class="tag">Support</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-HLP-005</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Accounts & Billing Help</h3>
+                        <p class="test-objective">Test account and billing support section</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Accounts & Billing help section available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Accounts & Billing help</li>
+                                <li>Browse billing-related FAQs</li>
+                                <li>Test billing support contact if available</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Billing FAQs comprehensive</li>
+                                <li>✅ Clear explanation of subscription options</li>
+                                <li>✅ Contact method available for billing issues</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 billing_faq_item_toggled</span>
+                            <span class="tag">Billing</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-HLP-006</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">FAQ Accordion Interaction</h3>
+                        <p class="test-objective">Test FAQ expand/collapse functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>FAQ section with multiple items</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to FAQ section</li>
+                                <li>Tap FAQ item to expand</li>
+                                <li>Tap again to collapse</li>
+                                <li>Test multiple items</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ FAQ items expand/collapse smoothly</li>
+                                <li>✅ Animation is smooth and clear</li>
+                                <li>✅ Content displays correctly when expanded</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag ui">Accordion</span>
+                            <span class="tag">FAQ</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 9. Achievements & Performance -->
+            <div class="test-category" id="achievements">
+                <div class="category-header">
+                    <h2><span class="category-icon">🏆</span> Achievements & Gamification <span class="test-count">(5)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACH-001</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Achievements Screen Display</h3>
+                        <p class="test-objective">Test achievements screen layout and data display</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Achievements feature available</li>
+                                <li>User account logged in</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Achievements screen</li>
+                                <li>Verify achievement cards display</li>
+                                <li>Check points and streak information</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Achievement cards load properly</li>
+                                <li>✅ Total points displayed accurately</li>
+                                <li>✅ Current streak shown correctly</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 achievements_page_viewed</span>
+                            <span class="tag">Gamification</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACH-002</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Daily Streak Tracking</h3>
+                        <p class="test-objective">Test daily connection streak tracking</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Daily streak system implemented</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect to VPN daily for multiple days</li>
+                                <li>Check streak counter increases</li>
+                                <li>Verify streak resets if day missed</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Streak counter increments daily</li>
+                                <li>✅ Streak resets appropriately when missed</li>
+                                <li>✅ Visual indicators for current streak</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Streak</span>
+                            <span class="tag">Daily Login</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACH-003</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Points System</h3>
+                        <p class="test-objective">Test points earning and display</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Points system active</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Perform point-earning actions</li>
+                                <li>Check points balance updates</li>
+                                <li>Verify point history if available</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Points awarded for actions</li>
+                                <li>✅ Balance updates immediately</li>
+                                <li>✅ Point earning events logged</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Points</span>
+                            <span class="tag">Rewards</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACH-004</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Achievement Unlock Notification</h3>
+                        <p class="test-objective">Test achievement unlock notifications</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Achievement notification system implemented</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Complete actions to unlock achievement</li>
+                                <li>Verify unlock notification appears</li>
+                                <li>Check achievement marked as completed</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Achievement notification displays</li>
+                                <li>✅ Notification includes achievement details</li>
+                                <li>✅ Achievement status updates to completed</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 achievement_unlocked</span>
+                            <span class="tag">Notifications</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-ACH-005</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Leaderboard Integration</h3>
+                        <p class="test-objective">Test leaderboard functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Leaderboard feature available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to leaderboard section</li>
+                                <li>Verify personal ranking displays</li>
+                                <li>Check leaderboard updates</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Personal position shown accurately</li>
+                                <li>✅ Leaderboard data loads within 5 seconds</li>
+                                <li>✅ Rankings update when refreshed</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 leaderboard_viewed</span>
+                            <span class="tag">Leaderboard</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 10. Network & Performance -->
+            <div class="test-category" id="network">
+                <div class="category-header">
+                    <h2><span class="category-icon">📡</span> Connectivity & Network <span class="test-count">(5)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-NET-001</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">WiFi Network Changes</h3>
+                        <p class="test-objective">Test VPN behavior during WiFi network changes</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Active VPN connection</li>
+                                <li>Multiple WiFi networks available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect VPN while on WiFi network A</li>
+                                <li>Switch to different WiFi network B</li>
+                                <li>Monitor VPN reconnection behavior</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ VPN detects network change</li>
+                                <li>✅ Automatically reconnects within 30 seconds</li>
+                                <li>✅ Connection remains stable after switch</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 network_change_detected</span>
+                            <span class="tag vpn">Network Handling</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-NET-002</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Cellular to WiFi Handoff</h3>
+                        <p class="test-objective">Test network handoff from cellular to WiFi</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Both cellular and WiFi available</li>
+                                <li>Active VPN connection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect VPN using cellular data</li>
+                                <li>Join WiFi network</li>
+                                <li>Verify smooth transition</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ VPN transitions to WiFi seamlessly</li>
+                                <li>✅ No connection interruption during handoff</li>
+                                <li>✅ Network change detected and handled</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">Network Handoff</span>
+                            <span class="tag">Cellular</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-NET-003</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Network Connectivity Loss</h3>
+                        <p class="test-objective">Test behavior when all connectivity lost</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Active VPN connection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Establish VPN connection</li>
+                                <li>Turn on airplane mode</li>
+                                <li>Turn off airplane mode after 1 minute</li>
+                                <li>Monitor reconnection behavior</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Connection status updates to disconnected</li>
+                                <li>✅ Auto-reconnect attempts when connectivity returns</li>
+                                <li>✅ No Internet screen shows during outage</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">Network Loss</span>
+                            <span class="tag">Auto-Reconnect</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-NET-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Poor Network Conditions</h3>
+                        <p class="test-objective">Test VPN performance under poor network conditions</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Method to simulate poor network (network link conditioner)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect VPN under good conditions</li>
+                                <li>Introduce network degradation (high latency/packet loss)</li>
+                                <li>Monitor VPN stability</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ VPN maintains connection despite degraded network</li>
+                                <li>✅ Performance degrades gracefully</li>
+                                <li>✅ Connection doesn't drop unnecessarily</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">Poor Network</span>
+                            <span class="tag">Stability</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-NET-005</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">IPv6 Network Support</h3>
+                        <p class="test-objective">Test VPN functionality on IPv6 networks</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>IPv6-enabled network available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect to IPv6-enabled network</li>
+                                <li>Establish VPN connection</li>
+                                <li>Test IPv6 functionality and leak prevention</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ VPN works correctly on IPv6 networks</li>
+                                <li>✅ IPv6 traffic properly tunneled</li>
+                                <li>✅ No IPv6 leaks outside VPN</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">IPv6</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 11. Security & Performance -->
+            <div class="test-category" id="security">
+                <div class="category-header">
+                    <h2><span class="category-icon">🔒</span> Security & Privacy <span class="test-count">(5)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p0">
+                        <div class="test-header">
+                            <span class="test-id">TC-SEC-001</span>
+                            <span class="test-priority">P0 - Critical</span>
+                        </div>
+                        <h3 class="test-title">DNS Leak Protection</h3>
+                        <p class="test-objective">Test DNS leak prevention functionality</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>DNS leak testing capability</li>
+                                <li>Active VPN connection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect to VPN</li>
+                                <li>Perform DNS leak test using online tools</li>
+                                <li>Verify DNS queries route through VPN</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ DNS queries go through VPN servers only</li>
+                                <li>✅ No DNS leaks to ISP or local network</li>
+                                <li>✅ DNS over HTTPS/TLS used when possible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">DNS Leak</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p0">
+                        <div class="test-header">
+                            <span class="test-id">TC-SEC-002</span>
+                            <span class="test-priority">P0 - Critical</span>
+                        </div>
+                        <h3 class="test-title">IP Address Masking</h3>
+                        <p class="test-objective">Verify IP address is properly masked by VPN</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>IP address checking capability (online tools)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Check IP address before VPN connection</li>
+                                <li>Connect to VPN</li>
+                                <li>Verify IP address changes to VPN server location</li>
+                                <li>Disconnect and verify IP returns to original</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ IP address changes to VPN server location</li>
+                                <li>✅ Real IP address completely hidden</li>
+                                <li>✅ IP returns to original after disconnection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">IP Masking</span>
+                            <span class="tag">Privacy</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-SEC-003</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Data Encryption Verification</h3>
+                        <p class="test-objective">Verify VPN traffic encryption</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Network traffic analysis tools</li>
+                                <li>Technical knowledge of packet inspection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Set up network traffic monitoring</li>
+                                <li>Connect VPN and browse internet</li>
+                                <li>Analyze captured traffic for encryption</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ All traffic encrypted before leaving device</li>
+                                <li>✅ No unencrypted data leaks</li>
+                                <li>✅ Strong encryption protocols used (ChaCha20, AES-256)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">Encryption</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-SEC-004</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Keychain Security</h3>
+                        <p class="test-objective">Test secure storage of credentials in Keychain</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Account login credentials</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Login to account</li>
+                                <li>Verify credentials stored in iOS Keychain</li>
+                                <li>Check no plaintext credential storage</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Credentials stored in iOS Keychain</li>
+                                <li>✅ No plaintext credential storage anywhere</li>
+                                <li>✅ Keychain access properly configured</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Keychain</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-SEC-005</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">WebRTC Leak Protection</h3>
+                        <p class="test-objective">Test WebRTC leak prevention</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>WebRTC leak test capability</li>
+                                <li>Active VPN connection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Connect to VPN</li>
+                                <li>Visit WebRTC leak test website</li>
+                                <li>Verify no real IP exposed via WebRTC</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ WebRTC does not expose real IP address</li>
+                                <li>✅ Only VPN server IP visible</li>
+                                <li>✅ WebRTC leak protection active</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">WebRTC</span>
+                            <span class="tag">Leak Protection</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 12. Performance Testing -->
+            <div class="test-category" id="performance">
+                <div class="category-header">
+                    <h2><span class="category-icon">⚡</span> Performance & Stability <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p0">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRF-001</span>
+                            <span class="test-priority">P0 - Critical</span>
+                        </div>
+                        <h3 class="test-title">App Launch Performance</h3>
+                        <p class="test-objective">Test app cold launch performance</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Performance testing tools (Xcode Instruments)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Force close app completely</li>
+                                <li>Launch app and measure startup time</li>
+                                <li>Record time to interactive UI</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Cold launch completes within 400ms on modern devices</li>
+                                <li>✅ App interactive within 500ms on older devices</li>
+                                <li>✅ Launch performance consistent across attempts</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Launch Time</span>
+                            <span class="tag">Performance</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRF-002</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Memory Usage Monitoring</h3>
+                        <p class="test-objective">Test app memory consumption and leak detection</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Memory monitoring capability (Instruments)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Use app normally for extended period (30+ minutes)</li>
+                                <li>Connect/disconnect VPN multiple times</li>
+                                <li>Monitor memory usage trends</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Memory usage remains stable over time</li>
+                                <li>✅ No memory leaks during normal operation</li>
+                                <li>✅ Memory usage under 150MB for main app</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Memory</span>
+                            <span class="tag">Performance</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRF-003</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Battery Impact Assessment</h3>
+                        <p class="test-objective">Test VPN impact on battery life</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Battery monitoring capability</li>
+                                <li>Fully charged device</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Monitor battery usage with VPN active for 1 hour</li>
+                                <li>Compare to usage without VPN</li>
+                                <li>Test different protocols for battery impact</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ VPN impact on battery reasonable (<10% additional drain/hour)</li>
+                                <li>✅ WireGuard shows better battery performance than OpenVPN</li>
+                                <li>✅ No excessive background battery usage</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Battery</span>
+                            <span class="tag vpn">Performance</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRF-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Connection Speed Performance</h3>
+                        <p class="test-objective">Test VPN connection speed impact</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Speed testing capability (Speedtest app)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Test internet speed without VPN</li>
+                                <li>Connect VPN and test speed again</li>
+                                <li>Compare speeds across different servers/protocols</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Speed reduction less than 20% for nearby servers</li>
+                                <li>✅ WireGuard provides best speed performance</li>
+                                <li>✅ Speed consistent during extended sessions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">Speed</span>
+                            <span class="tag">Performance</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRF-005</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Crash and Stability Testing</h3>
+                        <p class="test-objective">Test app stability under stress conditions</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Extended testing capability</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Use app continuously for extended periods (2+ hours)</li>
+                                <li>Rapidly connect/disconnect VPN multiple times</li>
+                                <li>Switch between features quickly</li>
+                                <li>Test with low memory/storage conditions</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ No crashes during normal or stress testing</li>
+                                <li>✅ App recovers gracefully from errors</li>
+                                <li>✅ State persistence works correctly</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Stability</span>
+                            <span class="tag">Crash Testing</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-PRF-006</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">UI Responsiveness</h3>
+                        <p class="test-objective">Test UI response time and 60fps rendering</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Frame rate monitoring capability</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate through all screens</li>
+                                <li>Trigger animations and transitions</li>
+                                <li>Monitor frame rate during interactions</li>
+                                <li>Test on both modern and older devices</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ UI maintains 60fps during normal operation</li>
+                                <li>✅ Button taps respond within 100-200ms</li>
+                                <li>✅ No stuttering during animations</li>
+                                <li>✅ Smooth scrolling in lists</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag ui">Responsiveness</span>
+                            <span class="tag">Performance</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 13. Games Module -->
+            <div class="test-category" id="games">
+                <div class="category-header">
+                    <h2><span class="category-icon">🎮</span> Games Module <span class="test-count">(4)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-GAM-001</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Games Tab Navigation</h3>
+                        <p class="test-objective">Test games module accessibility and navigation</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Games module enabled</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Navigate to Games tab</li>
+                                <li>Browse available games</li>
+                                <li>Select a game to launch</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Games tab accessible from main navigation</li>
+                                <li>✅ Game list loads quickly</li>
+                                <li>✅ Game thumbnails/icons displayed</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 games_tab_selected</span>
+                            <span class="tag">Games</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-GAM-002</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Game Launch</h3>
+                        <p class="test-objective">Test launching a game from within app</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>At least one game available</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Select a game from games list</li>
+                                <li>Tap play/launch button</li>
+                                <li>Wait for game to load</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Game launches successfully</li>
+                                <li>✅ Loading state shown if needed</li>
+                                <li>✅ Game playable within app or external browser</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 game_launched</span>
+                            <span class="tag">Game Launch</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-GAM-003</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Game Performance</h3>
+                        <p class="test-objective">Test game performance and responsiveness</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Game loaded and playable</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Launch a game</li>
+                                <li>Play for several minutes</li>
+                                <li>Monitor frame rate and responsiveness</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Game runs smoothly without stuttering</li>
+                                <li>✅ Touch inputs responsive</li>
+                                <li>✅ No excessive battery drain during gameplay</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Performance</span>
+                            <span class="tag">Games</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-GAM-004</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Exit Game and Return</h3>
+                        <p class="test-objective">Test exiting game and returning to app</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Game currently running</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>While in game, exit/close game</li>
+                                <li>Verify return to games list or main app</li>
+                                <li>Check app state preserved</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Can exit game cleanly</li>
+                                <li>✅ Returns to correct screen in app</li>
+                                <li>✅ No crashes or freezes</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Navigation</span>
+                            <span class="tag">Games</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 14. Onboarding & First Run -->
+            <div class="test-category" id="onboarding">
+                <div class="category-header">
+                    <h2><span class="category-icon">🚀</span> Onboarding & First Run <span class="test-count">(5)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-ONB-001</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">First Launch Experience</h3>
+                        <p class="test-objective">Test initial app launch and onboarding flow</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Fresh app installation</li>
+                                <li>No previous user data</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Launch app for the first time</li>
+                                <li>Go through onboarding screens</li>
+                                <li>Complete welcome flow</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Onboarding screens display properly</li>
+                                <li>✅ User can navigate through slides</li>
+                                <li>✅ Skip option available if desired</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 onboarding_started</span>
+                            <span class="tag">First Run</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-ONB-002</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">VPN Permission Request</h3>
+                        <p class="test-objective">Test VPN configuration permission flow</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Fresh app installation</li>
+                                <li>No VPN profile configured</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Complete onboarding</li>
+                                <li>Attempt first VPN connection</li>
+                                <li>iOS prompts for VPN permission</li>
+                                <li>Grant permission</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ VPN permission dialog appears</li>
+                                <li>✅ Clear explanation before permission request</li>
+                                <li>✅ VPN profile configured successfully after approval</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag vpn">VPN Permission</span>
+                            <span class="tag">Permissions</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-ONB-003</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Privacy Policy & Terms Acceptance</h3>
+                        <p class="test-objective">Test privacy policy and terms of service acceptance</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>First app launch</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Launch app for first time</li>
+                                <li>Review privacy policy/terms</li>
+                                <li>Accept terms to proceed</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Privacy policy accessible and readable</li>
+                                <li>✅ Terms of service displayed clearly</li>
+                                <li>✅ Cannot proceed without acceptance</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 terms_accepted</span>
+                            <span class="tag">Legal</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-ONB-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Skip Onboarding</h3>
+                        <p class="test-objective">Test skipping onboarding flow</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Fresh app install</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Launch app</li>
+                                <li>Look for "Skip" button during onboarding</li>
+                                <li>Tap skip</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Skip button visible and functional</li>
+                                <li>✅ Skips directly to main screen or login</li>
+                                <li>✅ Onboarding marked as completed</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag analytics">📊 onboarding_skipped</span>
+                            <span class="tag">Skip</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-ONB-005</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Notification Permission Request</h3>
+                        <p class="test-objective">Test notification permission request during onboarding</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Fresh installation</li>
+                                <li>Notifications not previously requested</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Go through onboarding</li>
+                                <li>Wait for notification permission request</li>
+                                <li>Accept or deny permission</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Permission requested at appropriate time</li>
+                                <li>✅ Clear explanation of why notifications needed</li>
+                                <li>✅ App works regardless of permission choice</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Notifications</span>
+                            <span class="tag">Permissions</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 15. UI/UX & Accessibility -->
+            <div class="test-category" id="ui-ux">
+                <div class="category-header">
+                    <h2><span class="category-icon">♿</span> UI/UX & Accessibility <span class="test-count">(6)</span></h2>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="category-content">
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-UIA-001</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">VoiceOver Compatibility</h3>
+                        <p class="test-objective">Test VoiceOver screen reader support</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>VoiceOver enabled in iOS settings</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Enable VoiceOver</li>
+                                <li>Navigate through app using VoiceOver</li>
+                                <li>Trigger VPN connection via VoiceOver</li>
+                                <li>Test all major features</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ All interactive elements have accessibility labels</li>
+                                <li>✅ VoiceOver can navigate entire app</li>
+                                <li>✅ VPN status announced clearly</li>
+                                <li>✅ All buttons and controls accessible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">VoiceOver</span>
+                            <span class="tag">Accessibility</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-UIA-002</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Dynamic Type Support</h3>
+                        <p class="test-objective">Test dynamic font size support</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Access to iOS text size settings</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Open iOS Settings > Display > Text Size</li>
+                                <li>Increase text size to maximum</li>
+                                <li>Return to VMP app</li>
+                                <li>Check all screens adapt to larger text</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ All text scales appropriately</li>
+                                <li>✅ No text truncation or overlap</li>
+                                <li>✅ Layouts adjust to accommodate larger text</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Dynamic Type</span>
+                            <span class="tag">Accessibility</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p1">
+                        <div class="test-header">
+                            <span class="test-id">TC-UIA-003</span>
+                            <span class="test-priority">P1 - High</span>
+                        </div>
+                        <h3 class="test-title">Dark Mode Support</h3>
+                        <p class="test-objective">Test dark mode appearance and consistency</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Device supports dark mode</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Enable dark mode in iOS settings</li>
+                                <li>Navigate through entire app</li>
+                                <li>Verify all screens support dark mode</li>
+                                <li>Switch between light/dark modes</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ All screens adapt to dark mode</li>
+                                <li>✅ Colors remain readable and accessible</li>
+                                <li>✅ Icons and images have dark variants</li>
+                                <li>✅ Smooth transition between modes</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag ui">Dark Mode</span>
+                            <span class="tag">Appearance</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-UIA-004</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Haptic Feedback</h3>
+                        <p class="test-objective">Test haptic feedback for user interactions</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Device with haptic engine</li>
+                                <li>Haptics not disabled in settings</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Tap connect button</li>
+                                <li>Toggle switches in settings</li>
+                                <li>Experience connection success/failure</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Appropriate haptic on connect button tap</li>
+                                <li>✅ Success haptic on successful connection</li>
+                                <li>✅ Error haptic on connection failure</li>
+                                <li>✅ Haptics feel appropriate and not excessive</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag ui">Haptics</span>
+                            <span class="tag">Feedback</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p2">
+                        <div class="test-header">
+                            <span class="test-id">TC-UIA-005</span>
+                            <span class="test-priority">P2 - Medium</span>
+                        </div>
+                        <h3 class="test-title">Reduce Motion Support</h3>
+                        <p class="test-objective">Test support for reduce motion accessibility setting</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Access to iOS accessibility settings</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Enable "Reduce Motion" in iOS accessibility settings</li>
+                                <li>Navigate through app</li>
+                                <li>Trigger animations (connect, screen transitions)</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ Animations simplified or replaced with fades</li>
+                                <li>✅ No jarring motion-heavy transitions</li>
+                                <li>✅ App remains functional with reduced motion</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag">Reduce Motion</span>
+                            <span class="tag">Accessibility</span>
+                        </div>
+                    </div>
+
+                    <div class="test-case priority-p3">
+                        <div class="test-header">
+                            <span class="test-id">TC-UIA-006</span>
+                            <span class="test-priority">P3 - Low</span>
+                        </div>
+                        <h3 class="test-title">Landscape Orientation Support</h3>
+                        <p class="test-objective">Test app behavior in landscape orientation</p>
+                        
+                        <div class="test-section">
+                            <h4>Prerequisites:</h4>
+                            <ul>
+                                <li>Device rotation not locked</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Steps:</h4>
+                            <ol>
+                                <li>Rotate device to landscape mode</li>
+                                <li>Navigate through app in landscape</li>
+                                <li>Test VPN connection in landscape</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="test-section">
+                            <h4>Expected Result:</h4>
+                            <ul>
+                                <li>✅ All screens adapt to landscape if supported</li>
+                                <li>✅ Layout remains readable and functional</li>
+                                <li>✅ No UI elements cut off or inaccessible</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="test-tags">
+                            <span class="tag ui">Orientation</span>
+                            <span class="tag">Layout</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
 
         </div>
 
